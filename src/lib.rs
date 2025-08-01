@@ -23,7 +23,7 @@
 //!
 //! # Usage
 //!
-//! This crate is [on crates.io](https://crates.io/crates/rand) and
+//! This crate is [on crates.io](https://crates.io/crates/bloom) and
 //! can be used by adding `bloom` to the dependencies in your
 //! project's `Cargo.toml`.
 //!
